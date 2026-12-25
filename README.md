@@ -9,10 +9,6 @@ pay for a stupid FF or Chrome google extension.
 
 # 🐦 Twitter I Like This Bot
 
-<p align="center">
-  <img src="https://media.tenor.com/RTDwD5D6G9EAAAAi/downsign-twitter-followers.gif" alt="Twitter I Like This Bot Logo"/>
-</p>
-
 ## About 📚
 
 This is a simple and fun JavaScript bot that automates 🤖 liking 🥰 Twitter posts, which (probably) helps with engagement, and gaining followers(?). 
