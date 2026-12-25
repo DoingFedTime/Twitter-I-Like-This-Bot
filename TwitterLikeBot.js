@@ -11,7 +11,7 @@ function autoLike() {
     return;
   }
 
-  // Only "like" the first post for demo purposes.
+  // Click the first "Like" button found on the page.
   const buttonToClick = likeButtons[0];
 
   buttonToClick.click();
